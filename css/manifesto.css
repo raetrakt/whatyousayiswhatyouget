@@ -10,6 +10,7 @@ p,
 li,
 li * {
   font-size: var(--body-size);
+  line-height: var(--body-line-height);
 }
 
 li.li-bullet-0:before {
@@ -22,7 +23,8 @@ li.li-bullet-0:before {
   margin-left: calc(var(--baseline) * 1.5);
 }
 
-p, li {
+p,
+li {
   margin-bottom: var(--baseline);
 }
 
@@ -31,10 +33,11 @@ body p:first-of-type {
 }
 
 body p:last-of-type {
-  padding-bottom: calc(var(--baseline)*2);
+  padding-bottom: calc(var(--baseline) * 2);
 }
 
-.footnote, sup {
+.footnote,
+sup {
   font-family: 'True Sans Mono', monospace;
   font-size: var(--notes-size);
   line-height: var(--notes-line-height);
