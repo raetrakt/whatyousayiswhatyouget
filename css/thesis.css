@@ -25,7 +25,7 @@ p {
 }
 
 .thesis-body-title {
-  text-box-trim: trim-start;
+  text-box: trim-start cap alphabetic;
 }
 
 p:not(.title-text-inner p, .table-of-contents p, p.code, .subtle-heading, .page-footnotes p),
@@ -94,6 +94,7 @@ h3:has(+ h4) {
 
   .toc-toggle {
     display: block;
+    text-box: trim-start cap alphabetic;
     background: none;
     border: none;
     padding: 0;
