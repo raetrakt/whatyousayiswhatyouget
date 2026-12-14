@@ -118,6 +118,10 @@ h3:has(+ h4) {
     display: block;
   }
 
+  .table-of-contents.toc-open p.toc-level-4 {
+    display: none;
+  }
+
   .title-text-inner {
     flex-direction: column;
     gap: var(--notes-baseline);

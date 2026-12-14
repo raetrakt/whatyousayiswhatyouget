@@ -48,6 +48,7 @@ const buildToc = () => {
     const p = document.createElement('p');
     const level = parseInt(heading.tagName.substring(1), 10);
     if (level == 3 || level === 4 || level === 5) p.classList.add('low-level-heading');
+    p.classList.add(`toc-level-${level}`);
     const isMobile = window.innerWidth < 800;
     const indent = '\u00A0'.repeat(indentLevel * (isMobile ? 0 : 2));
     p.textContent = indent;
