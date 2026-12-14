@@ -35,6 +35,31 @@
   font-display: swap;
 }
 
+/* Overrides the system "Times" lookup so browsers that substitute Times (e.g. Chrome on Android -> Noto Serif) use the bundled Termes instead. */
+@font-face {
+  font-family: 'Times';
+  src:
+    local('Times Roman'),
+    local('Times-Roman'),
+    local('Times'),
+    local('Times New Roman'),
+    local('TimesNewRomanPSMT'),
+    url('../assets/fonts/texgyretermes-regular.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Times';
+  src:
+    local('Times Italic'),
+    local('Times-Italic'),
+    local('Times New Roman Italic'),
+    local('TimesNewRomanPS-ItalicMT'),
+    url('../assets/fonts/texgyretermes-italic.otf') format('opentype');
+  font-style: italic;
+  font-display: swap;
+}
+
 *,
 *::before,
 *::after {
@@ -179,7 +204,7 @@ table {
 @media (max-width: 800px) {
   :root {
     --body-size: 1.15rem;
-    --body-line-height: 1.2;
+    --body-line-height: 1.3;
   }
 
   .site-header {
