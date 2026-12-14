@@ -35,6 +35,10 @@
   font-display: swap;
 }
 
+.keep-together {
+  white-space: nowrap;
+}
+
 /* Overrides the system "Times" lookup so browsers that substitute Times (e.g. Chrome on Android -> Noto Serif) use the bundled Termes instead. */
 @font-face {
   font-family: 'Times';
